@@ -1,5 +1,5 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 export default function App() {
   return (
@@ -7,11 +7,11 @@ export default function App() {
     <View style={styles.azul}>
     </View>
     <View style={styles.branco}>
-      <Text style={styles.text}>France</Text>
     </View>
     <View style={styles.vermelho}>
     </View>
     </View>
+    
     
   );
 }
@@ -20,13 +20,15 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#ffffff',
-    flexDirection: 'row'
+    flexDirection: 'row',
   },
   azul: {
   flex: 1,
   backgroundColor: '#0004ff',
   alignItems: 'center',
   justifyContent: 'flex-start',
+  borderWidth: 2,
+  borderColor: 'black',
  },
 
  branco: {
@@ -34,6 +36,8 @@ const styles = StyleSheet.create({
   backgroundColor: '#ffffff',
   alignItems: 'center',
   justifyContent: 'center',
+  borderWidth: 2,
+  borderColor: 'black',
  },
 
  vermelho: {
@@ -41,15 +45,8 @@ const styles = StyleSheet.create({
   backgroundColor: '#ff0000',
   alignItems: 'center',
   justifyContent: 'flex-end',
+  borderWidth: 2,
+  borderColor: 'black',
  },
- 
- text: {  
-  flex: 1,
-  color: 'black',
-  alignContent: 'center',
-  justifyContent: 'center',
-  fontSize: 100,
-  fontWeight: 'bold'
- }
 
 });
